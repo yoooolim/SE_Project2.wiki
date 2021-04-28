@@ -12,6 +12,9 @@ Welcome to the SE_Project2 wiki!
 milestone 별 진행상황
 ================================================================
 #### gitHub wiki/readme
+> README.md 파일 업로드 / 2021-04-27 / 박유림
+> skeleton code, text1, text2 업로드 / 2021-04-27 / 박유림
+> wiki 수정 / 2021-04-28 / 박유림
 
 #### 파일 정보 받아오기
 
